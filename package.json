@@ -1,0 +1,28 @@
+{
+  "name": "solidstart-template",
+  "version": "0.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "vinxi dev",
+    "dev": "vinxi dev",
+    "build": "vinxi build",
+    "serve": "vinxi start",
+    "format": "prettier --write \"**/*.{ts,tsx,scss,json}\""
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "sass": "^1.94.0",
+    "solid-devtools": "^0.34.4",
+    "typescript": "^5.9.3",
+    "vite-plugin-solid": "^2.11.10"
+  },
+  "dependencies": {
+    "@solidjs/router": "^0.15.4",
+    "@solidjs/start": "^1.2.0",
+    "prettier": "^3.6.2",
+    "solid-js": "^1.9.10",
+    "vinxi": "^0.5.8"
+  }
+}
